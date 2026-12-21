@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none" role="img" aria-label="Demostración visual de un panel de inventario">
+  <rect width="800" height="480" fill="#0A1A30"/>
+  <rect x="24" y="24" width="752" height="432" rx="18" fill="#0E2340" stroke="#3EE0FF" stroke-opacity="0.18"/>
+  <rect x="24" y="24" width="752" height="52" rx="18" fill="#102848"/>
+  <rect x="24" y="58" width="752" height="18" fill="#102848"/>
+  <circle cx="52" cy="50" r="6" fill="#2F7BFF"/>
+  <circle cx="74" cy="50" r="6" fill="#3EE0FF" fill-opacity="0.7"/>
+  <circle cx="96" cy="50" r="6" fill="#9BB0C9" fill-opacity="0.45"/>
+  <rect x="128" y="42" width="180" height="16" rx="8" fill="#1B3A63"/>
+  <rect x="48" y="100" width="168" height="328" rx="14" fill="#0B1E38"/>
+  <rect x="68" y="124" width="88" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.55"/>
+  <rect x="68" y="156" width="128" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.28"/>
+  <rect x="68" y="184" width="112" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.22"/>
+  <rect x="68" y="212" width="120" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.22"/>
+  <rect x="68" y="240" width="96" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.22"/>
+  <rect x="240" y="100" width="160" height="88" rx="14" fill="#123056"/>
+  <rect x="256" y="118" width="72" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.4"/>
+  <rect x="256" y="142" width="96" height="22" rx="6" fill="#2F7BFF" fill-opacity="0.85"/>
+  <rect x="416" y="100" width="160" height="88" rx="14" fill="#123056"/>
+  <rect x="432" y="118" width="72" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.4"/>
+  <rect x="432" y="142" width="88" height="22" rx="6" fill="#3EE0FF" fill-opacity="0.75"/>
+  <rect x="592" y="100" width="160" height="88" rx="14" fill="#123056"/>
+  <rect x="608" y="118" width="72" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.4"/>
+  <rect x="608" y="142" width="80" height="22" rx="6" fill="#2F7BFF" fill-opacity="0.55"/>
+  <rect x="240" y="208" width="512" height="220" rx="14" fill="#0B1E38"/>
+  <rect x="264" y="232" width="140" height="12" rx="6" fill="#E8EEF7" fill-opacity="0.7"/>
+  <rect x="264" y="268" width="464" height="1" fill="#3EE0FF" fill-opacity="0.16"/>
+  <rect x="264" y="292" width="180" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.35"/>
+  <rect x="520" y="292" width="72" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.45"/>
+  <rect x="640" y="288" width="64" height="18" rx="9" fill="#2F7BFF" fill-opacity="0.35"/>
+  <rect x="264" y="328" width="160" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.28"/>
+  <rect x="520" y="328" width="72" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.35"/>
+  <rect x="640" y="324" width="64" height="18" rx="9" fill="#3EE0FF" fill-opacity="0.22"/>
+  <rect x="264" y="364" width="200" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.28"/>
+  <rect x="520" y="364" width="72" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.35"/>
+  <rect x="640" y="360" width="64" height="18" rx="9" fill="#2F7BFF" fill-opacity="0.28"/>
+  <rect x="264" y="400" width="148" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.22"/>
+  <rect x="520" y="400" width="72" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.28"/>
+  <rect x="640" y="396" width="64" height="18" rx="9" fill="#9BB0C9" fill-opacity="0.18"/>
+</svg>

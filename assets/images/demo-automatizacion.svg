@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none" role="img" aria-label="Demostración visual de un flujo de automatización">
+  <rect width="800" height="480" fill="#0A1A30"/>
+  <rect x="24" y="24" width="752" height="432" rx="18" fill="#0E2340" stroke="#3EE0FF" stroke-opacity="0.18"/>
+  <rect x="56" y="56" width="220" height="16" rx="8" fill="#E8EEF7" fill-opacity="0.7"/>
+  <rect x="56" y="86" width="280" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.3"/>
+  <rect x="72" y="150" width="180" height="92" rx="16" fill="#123056" stroke="#2F7BFF" stroke-opacity="0.45"/>
+  <rect x="96" y="176" width="88" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.6"/>
+  <rect x="96" y="200" width="124" height="8" rx="4" fill="#9BB0C9" fill-opacity="0.3"/>
+  <path d="M252 196h72" stroke="#3EE0FF" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="324" cy="196" r="5" fill="#3EE0FF"/>
+  <rect x="340" y="150" width="180" height="92" rx="16" fill="#123056" stroke="#3EE0FF" stroke-opacity="0.4"/>
+  <rect x="364" y="176" width="88" height="10" rx="5" fill="#2F7BFF" fill-opacity="0.8"/>
+  <rect x="364" y="200" width="124" height="8" rx="4" fill="#9BB0C9" fill-opacity="0.3"/>
+  <path d="M520 196h72" stroke="#3EE0FF" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="592" cy="196" r="5" fill="#3EE0FF"/>
+  <rect x="608" y="150" width="132" height="92" rx="16" fill="#123056" stroke="#2F7BFF" stroke-opacity="0.45"/>
+  <rect x="628" y="176" width="72" height="10" rx="5" fill="#3EE0FF" fill-opacity="0.6"/>
+  <rect x="628" y="200" width="88" height="8" rx="4" fill="#9BB0C9" fill-opacity="0.3"/>
+  <rect x="72" y="286" width="656" height="132" rx="16" fill="#0B1E38"/>
+  <rect x="96" y="312" width="160" height="12" rx="6" fill="#E8EEF7" fill-opacity="0.55"/>
+  <rect x="96" y="344" width="608" height="8" rx="4" fill="#1B3A63"/>
+  <rect x="96" y="344" width="392" height="8" rx="4" fill="#2F7BFF"/>
+  <rect x="96" y="372" width="220" height="10" rx="5" fill="#9BB0C9" fill-opacity="0.28"/>
+  <rect x="560" y="368" width="144" height="28" rx="8" fill="#123056" stroke="#3EE0FF" stroke-opacity="0.3"/>
+</svg>
